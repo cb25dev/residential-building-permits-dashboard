@@ -71,6 +71,33 @@
     "warn": 1
    },
    "version": "2026-09.43205028"
+  },
+  {
+   "changes": {
+    "new": [
+     "raw/permits/county/co2610c.txt",
+     "raw/permits/county/co2610y.txt",
+     "raw/permits/state/st2610c.txt",
+     "raw/permits/state/st2610y.txt"
+    ],
+    "revised": []
+   },
+   "created_at": "2026-11-26T22:28:56Z",
+   "data_through": "2026-10",
+   "geography_vintage": 2025,
+   "git_commit": "b39b662f9c8089d2afa300682c3ace5ac4ebf04c",
+   "inputs_sha256": "31e314413898d42702b5da9e696a39adfdec22d7fdc9a23c29ccdfbc592a6831",
+   "population_vintage": 2025,
+   "processing_version": "1.1.0",
+   "summary": "Data through 2026-10; new reporting month (was 2026-09)",
+   "ttm_complete_counties": 3013,
+   "us_ttm_official": 1405995,
+   "validation": {
+    "fail": 0,
+    "pass": 24,
+    "warn": 1
+   },
+   "version": "2026-10.31e31441"
   }
  ]
 }
